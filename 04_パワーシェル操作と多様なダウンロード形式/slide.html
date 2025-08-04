@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>多様な出力形式と環境適応性</title>
+  <style>
+    body {
+      font-family: 'Meiryo', sans-serif;
+      background: #121212;
+      color: #eee;
+      padding: 40px;
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    .left-aligned {
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: 700;
+      margin-bottom: 0.5em;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+    }
+
+    p {
+      font-size: 1.4em;
+      line-height: 1.8em;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+    }
+
+    .images-container {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+
+    .image-wrapper {
+  position: relative;
+  overflow: visible;
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  transform-origin: left center;  /* ←ここがポイント！ */
+}
+
+.image-wrapper:hover {
+  transform: scale(3.0);
+  z-index: 10;
+}
+
+
+    .image-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .button-container {
+      margin-top: 20px;
+    }
+
+    .button-container a {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #007acc;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 3px 6px rgba(0,122,204,0.4);
+      transition: background-color 0.3s ease;
+    }
+
+    .button-container a:hover {
+      background-color: #005f99;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="left-aligned">
+    <h1>多様な出力形式と環境適応性の設計思想</h1>
+
+    <p>
+      実務では、Notion・Excel・PowerPoint・PDF など、使用するツールや環境は人によって異なります。  
+      本プロジェクトではその多様性を前提に、作成した資料をあらゆる形式で出力・再活用できるように設計しています。<br><br>
+
+      ここで示すレイアウト図は、HomeStylerを用いて設計したアパレル店舗の内装案の一例です。  
+      これをPowerPointやPDFに自動変換し、必要な形式で自由にダウンロードできる仕組みを構築しています。<br><br>
+
+      「使う人の得意なツールに合わせて届ける」。その思想こそが、情報の共有と活用の本質です。  
+      本資料自体がその設計思想を体現しており、ツール横断の柔軟な運用を可能にしています。
+    </p>
+
+    <div class="images-container">
+      <div class="image-wrapper">
+        <img src="ppt_sample1.png" alt="レイアウト図1" />
+      </div>
+      <div class="image-wrapper">
+        <img src="ppt_sample2.png" alt="レイアウト図2" />
+      </div>
+    </div>
+
+    <div class="button-container">
+      <a href="../index.html">トップページに戻る</a>
+    </div>
+  </div>
+
+</body>
+</html>

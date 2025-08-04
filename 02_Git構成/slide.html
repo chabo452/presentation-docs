@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang='ja'>
+<head>
+<meta charset='UTF-8'>
+<title>業務構成の可視化と自動化</title>
+<style>
+  body {
+  font-family: 'Meiryo', sans-serif;
+  background: #121212;
+  color: #eee;
+  padding: 40px;
+  padding-bottom: 100px; /* 👈 ボタン高さ分の余白 */
+  margin: 0;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+  h1 {
+    font-size: 3.2em;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+  }
+  p {
+    font-size: 1.4em;
+    line-height: 1.8em;
+    max-width: 720px;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+  }
+  .background {
+    position: fixed;
+    top: 50%;
+    left: 75%;          /* 75%に右寄せ */
+    width: 90vw;
+    max-width: 1100px;
+    height: auto;
+    max-height: 80vh;
+    transform: translate(-75%, -50%); /* X軸を75%分左にずらす */
+    opacity: 0.55;
+    filter: brightness(0.85);
+    object-fit: contain;
+    pointer-events: none;
+    z-index: -1;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(0, 0, 255, 0.6);
+  }
+</style>
+</head>
+<body>
+  <img src='notion_minutes.png' alt='議事録の背景画像' class='background' />
+  <h1>業務構成の可視化と自動化</h1>
+<p>
+  業務の中で発生する音声会議を、録音から議事録化まで一気通貫で処理できる仕組みを構築しました。  
+  ボタン一つで音声をローカルからGoogle Driveへ保存し、Whisperによる文字起こしを経て、  
+  Google Apps Scriptと連携して議事録をNotionに自動で要約・反映しています。
+</p>
+
+<p>
+  Notionはあくまで表示の場であり、本質的な狙いは「人を介さずに情報を整理・共有できる仕組みの構築」です。  
+  使用するツールには柔軟性を持たせ、再現性と応用性を重視しています。
+</p>
+
+<p>
+  この資料では、実際のGit構成、スクリプト、Notion出力例を通して、  
+  業務の可視化と自動化の仕組みを紹介します。
+</p>
+<div style='
+  position: fixed;
+  bottom: 40px;
+  left: 40px;
+'>
+  <a href='../index.html' style='
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007acc;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 3px 6px rgba(0,122,204,0.4);
+    transition: background-color 0.3s ease;
+  ' onmouseover='this.style.backgroundColor="#005f99"' onmouseout='this.style.backgroundColor="#007acc"'>
+    トップページに戻る
+  </a>
+</div>
+</body>
+</html>
+
+

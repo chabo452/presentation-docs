@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang='ja'>
+<head>
+<meta charset='UTF-8'>
+<title>ドキュメント例</title>
+<style>
+  body {
+  font-family: 'Meiryo', sans-serif;
+  background: #121212;
+  color: #eee;
+  padding: 50px 60px;
+  margin: 0;
+  min-height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  align-items: flex-start; /* 中央揃えは解除 */
+  justify-content: flex-start;
+}
+  .content {
+    max-width: 600px;
+    z-index: 10;
+  }
+  h1 {
+    font-size: 3.6em;
+    font-weight: 800;
+    margin-bottom: 0.5em;
+    color: #39a0ed;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.9);
+  }
+  p {
+    font-size: 1.5em;
+    line-height: 2em;
+    max-width: 100%;
+    color: #ddd;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+  }
+  .background-container {
+    position: relative;
+    flex-grow: 1;
+    height: 90vh;
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .background {
+    max-width: 900px;
+    width: 85vw;
+    max-height: 90vh;
+    border-radius: 20px;
+    box-shadow:
+      0 0 40px 10px rgba(57, 160, 237, 0.5),
+      0 0 60px 20px rgba(57, 160, 237, 0.3);
+    filter: brightness(1.1);
+    object-fit: contain;
+    user-select: none;
+    pointer-events: none;
+    transition: transform 0.3s ease;
+  }
+  .background-container:hover .background {
+    transform: scale(1.05) translateX(20px);
+    filter: brightness(1.25);
+    box-shadow:
+      0 0 50px 15px rgba(57, 160, 237, 0.8),
+      0 0 70px 25px rgba(57, 160, 237, 0.6);
+  }
+</style>
+</head>
+<body>
+  <div class="content">
+  <h1>ドキュメント例：Notionカレンダー連携</h1>
+  <p>
+    こちらはNotionのカレンダー表示のスクリーンショットです。  
+    タスク管理やスケジュール調整を視覚的に行うことができますが、  
+    本システムではGoogleカレンダーとの双方向連携を実現しています。
+  </p>
+  <p>
+    音声で取得した会議情報は、Google Apps Script (GAS) を介してGoogleカレンダーに反映され、  
+    そのデータをNotionカレンダーに自動同期しています。  
+    これにより、複数のツールを横断しつつも、最新のスケジュールを一元管理可能です。
+  </p>
+  <p>
+    連携の中核はGASの自動トリガーとAPI連携で、  
+    手動操作を極力減らし、業務の効率化と情報の整合性維持を実現しています。  
+    ユーザーはNotionの直感的なUIでスケジュールを確認しつつ、  
+    バックグラウンドで正確なカレンダー管理が行われる設計です。
+  </p>
+</div>
+  <div class="background-container">
+    <img src='notion_calendar.png' alt='Notionカレンダーの背景画像' class='background' />
+  </div>
+<div style='margin-top: 40px;'>
+  <a href='../index.html' style='
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007acc;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 3px 6px rgba(0,122,204,0.4);
+    transition: background-color 0.3s ease;
+  ' onmouseover='this.style.backgroundColor=""#005f99""' onmouseout='this.style.backgroundColor=""#007acc""'>
+    トップページに戻る
+  </a>
+</div>
+</body>
+</html>
+
+
